@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stripe.Payments.Platform.U20231e504", "Stripe.Payments.Platform.U20231e504.csproj", "{A3FA30A1-3EE8-449D-995B-62E9D724B7BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3FA30A1-3EE8-449D-995B-62E9D724B7BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3FA30A1-3EE8-449D-995B-62E9D724B7BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3FA30A1-3EE8-449D-995B-62E9D724B7BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3FA30A1-3EE8-449D-995B-62E9D724B7BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
